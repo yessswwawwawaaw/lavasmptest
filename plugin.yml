@@ -1,0 +1,21 @@
+name: LavaCore
+version: 1.0.0
+main: me.lava.LavaCore
+api-version: '1.20'
+softdepend: [Vault, floodgate]
+commands:
+  bal: {aliases: [balance]}
+  baltop: {}
+  pay: {usage: /pay <player> <amount>}
+  worth: {}
+  sell: {}
+  sellhand: {}
+  sellall: {}
+  sethome: {}
+  home: {}
+  delhome: {}
+  spawn: {}
+  tpa: {usage: /tpa <player>}
+  tpahere: {usage: /tpahere <player>}
+  tpaccept: {}
+  tpdeny: {}

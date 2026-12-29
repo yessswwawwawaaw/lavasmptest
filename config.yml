@@ -1,0 +1,13 @@
+starting-money: 1000
+default-homes: 2       # permission lavacore.homes.<n> raises this (up to 50)
+warmup-seconds: 5
+combat-seconds: 15
+tpa-expire-seconds: 60
+worth:                 # sell price per item (whole dollars)
+  COBBLESTONE: 1
+  WHEAT: 3
+  COAL: 5
+  IRON_INGOT: 12
+  GOLD_INGOT: 20
+  DIAMOND: 100
+  NETHERITE_INGOT: 1500
